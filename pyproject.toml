@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "story-to-song"
+version = "0.1.1"
+readme = "README.md"
+license = "MIT"
+description = "Story interviews, reviewed lyrics and music direction, then one generated song."
+requires-python = ">=3.12"
+dependencies = [
+  "httpx>=0.28,<1",
+  "httpx2==2.13.1",
+  "pydantic>=2.12,<3",
+  "agent-framework-core==1.19.0",
+  "agent-framework-openai==1.14.4",
+  "openai==3.23.0",
+  "pypinyin==0.55.0",
+]
+
+[project.scripts]
+story-to-song = "story_to_song.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"story_to_song.engine.agents.prompts" = ["*.md", "legacy/*.md", "composition/*.md", "composition/*.json", "composition/LICENSE", "composition/NOTICE"]

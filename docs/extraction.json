@@ -1,0 +1,405 @@
+{
+  "source": "heartgift Python agent engine",
+  "files": [
+    {
+      "path": "src/story_to_song/engine/agents/preview.py",
+      "source_sha256": "84148530ca71a624f1b89a3eee9750d57fb93eebace6624e9666748e3e70ccd1"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/service.py",
+      "source_sha256": "1ca98f3815c1c09890d199b757e1a3f2469e07f4ec5daae87b05caf2ac85fb28"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prosody.py",
+      "source_sha256": "3bb2ae9ce077141a6be08fa7d9e92a7aa5a7c42a2c569447e6ecea59c5669555"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/lyrics.py",
+      "source_sha256": "ca700cc49509a76722e9c7035699810fd2823520b66c5bf3479e7f21e42e0d39"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/review_evidence.py",
+      "source_sha256": "f422c91e1ed2ea6ae485fbb43e9ab303e6ecdb83a5a80f9c31e1a8bbebd83c40"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/arrangement_variety.py",
+      "source_sha256": "657b08b8a8ae7ddf0e7219f32e6ad017e2d4c7612f70f801a10fad828c64af46"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/runtime.py",
+      "source_sha256": "cbf67d7f6cd03f8b0f9e1c4ef00ec75baf8bfbb22c293cf22c1414276c744480"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/context.py",
+      "source_sha256": "0d0d785bd614ffcbee5ab272e841cbccf8c83ba0b19003a6fcb526df44addc58"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/inputs.py",
+      "source_sha256": "7f195f3c3072f58c01c6e9c0f0bfa8031afd161aa48d1d89b8973bc3f7a3fc7f"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/music_prompt.py",
+      "source_sha256": "4167cdfd9ca90dbef11cfa3b1cc33c5828cf7f0206a8f8db59966fc4b223e478"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/core_translation.py",
+      "source_sha256": "5f9045e4784d01919bb26489a22ba2522d4cf7e559feeb18d32344ac1297c9eb"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/contracts.py",
+      "source_sha256": "866f6c8d782670618a09e41718988c2905fae7f964832b3829a5b8bb41435a11"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/fidelity.py",
+      "source_sha256": "8469acfe62aa98b974ed36ad3cb6e1aae8312adff3a475ef3c8c6314a412d855"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/review_recovery.py",
+      "source_sha256": "f256a2c2d0f71a760c34792f8c045a2e15700b7c74077fa9298656f36a704530"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/workflow.py",
+      "source_sha256": "286c39032ee2195c4368e1ceab000bbffc6313aebfc29f4bdae2b6e854f78768"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/progress.py",
+      "source_sha256": "d1acc56286327f8d393c9b0539f977609927c019825ef3a24284e29cd7afdcf0"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/streaming.py",
+      "source_sha256": "357ba469d3f4e76458df7c174b9f4f40d76b7083e994bae8dbb1b582796351e4"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/writing_notes.py",
+      "source_sha256": "f3403f730f07f05205e7768b7f6ea520f8d4bd82a0ed40ab69bee9a1945994c9"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/format_repair.py",
+      "source_sha256": "7e59d8fdb3ea732333682a2f2038f5f614a997939808bd4edad52db363b4771a"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/providers/siliconflow.py",
+      "source_sha256": "bba3e1e8cc01a01fe8639624663f7c8a7d01858ea518fb4c1c2823da37f320f9"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/providers/__init__.py",
+      "source_sha256": "15464b7e9a8079da516e7a8b13054991a0a4949a6a5293988c15a96c9b7b2054"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/text_repair.py",
+      "source_sha256": "fd0877f13039d6734252c82b5e1e23c2d168a5a4518bde201bf549e063a5cfec"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/questions.py",
+      "source_sha256": "ef9482369de67d6ce3e86cadfd229d792a573b2db53d3195a550c0d05c7bd2b1"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/__init__.py",
+      "source_sha256": "f44fb7a7e8bcadbaa605226d0c7402d5faeb71238e6e02148f1d6f0be1e2bf6e"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/guided.py",
+      "source_sha256": "efa44fecd19f70f290fdc7e3e3f37a235f7462241c0c8688f11e47b5404c64f4"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/review.py",
+      "source_sha256": "b57b9415d842286845acf8e3779d35f70e01c9c5002e7489a6b2b49d08557c46"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/summary.py",
+      "source_sha256": "37bf6579bcd34459d9492445bf31b908d039a3e8a5225445f98a992773701632"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/contracts.py",
+      "source_sha256": "a1ebb84e59cc402fdb632a3c160a85eabf3b780a8696904f94eeab9397691c63"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/interview/summary_check.py",
+      "source_sha256": "60c4647a29b55e097f76b3c8fb771832543d04cb058ab327aeb4957c0a36975f"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_question_input.md",
+      "source_sha256": "28e8b0bb623b4772056834d4f06a9c566f68db0c312c1b405a0cf627070b6905"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_question.md",
+      "source_sha256": "cc25867537e4e71107037f19e2e3c204eaa7313a50100a46ac11678ee5627851"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/planning_format_repair.md",
+      "source_sha256": "d4c2d22ef3790c83c46e8be8a40a47d8f1cd8ab353a66314dae274032ac93d1f"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/core_translation.md",
+      "source_sha256": "9ea8f12fd37e4d4604d795bf32fd475e68725047687708be8a3a3e2e306d1e35"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_music_scope.md",
+      "source_sha256": "9e4fb08fdddd27b24d4e952ebd788f15a90405c2a8cd036e8340fea08c4b87c0"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_material_input.md",
+      "source_sha256": "d01074b9a09e952715bb002b678f51c460af5ace18bc47f0e5f3f69f68ecb04c"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/common.md",
+      "source_sha256": "8aa38793d6c48704a985bef8fe75d54c139a9128fe9e6e2bba846ac9c90eb0c3"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/planning_generation_v4.md",
+      "source_sha256": "94852ee3a0d179ea58ba6b5eef27cb353f9a102bc83e406fc19d0bbe9226eee7"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/revision_scope_after_answers.md",
+      "source_sha256": "eda8633e08ffde1e33378ccc0bb9277bc57c8634f68a4ca4ed2e8b5398cd01ef"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_boundary_repair.md",
+      "source_sha256": "bb431d23c1967180197c96633fcd3ccc107e2a4a2563d5a99d714ccc75790d0a"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_summary_check.md",
+      "source_sha256": "c1329d52317756b0d65b1527a302f16f4bf29037250bca4b888cf112063d9566"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/expression.md",
+      "source_sha256": "6b840b3693bb418c80a1d852ebfbd8d024d66d49a94f0a069a6075001b2dee68"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_guided.md",
+      "source_sha256": "2769931822b4a040bf96803d0af8904548800a68d2388f21a105a0f7df6a685d"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_guided_summary.md",
+      "source_sha256": "4398626722e85302555a18f6b4f14a830b0bd4cfe4a1c5053acfb5d7c3a3bbda"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_summary_check_input.md",
+      "source_sha256": "365f744455384315b5b700fdae52b2a0a2e580a22683aca4e269dba0548af20e"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_review.md",
+      "source_sha256": "ce9e97e41992b95183af24a06a0dec050e5df94ffb4561b7e6f9715c588cb536"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/planning_contract_v5.md",
+      "source_sha256": "2fac4f393e95f3959110e05a76d8a33a0f5434a8036140ce3d9bff3f954eb9a5"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/__init__.py",
+      "source_sha256": "838622dc5d2591256d0132ee1a81cb07e18959ed4e806bc31711216f2c207777"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_material.md",
+      "source_sha256": "28d88de615afdb7922c7176395f0df93c469388a97a5aa8902d9a6abf883f3c2"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/lyric_revision.md",
+      "source_sha256": "98eaa38e3cb6061b7d797a868da91ff29cfba638d82e426c0be51c051287bf94"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/arrangement_flow.md",
+      "source_sha256": "b43ba9a9a4b053c909ea0468bd6ad68b3e7c076780890c0973be2463a1f6a442"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/writing_methods_v5.md",
+      "source_sha256": "14bcb6478d07c015a49bab7a439d0b5602db464914634c6fb3ff5f1d4dc2c293"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_summary_text_repair.md",
+      "source_sha256": "ea1f1cad4acf93fedc558fa9a9b1f6ebc4b5b55ec83b3b678d70e5b93d86e241"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_input.md",
+      "source_sha256": "7713a8afe0e8caec3c583cef18d2fe74b4bde9f6aa4364417d8e8a02dbd335b7"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/lyric_music_alignment.md",
+      "source_sha256": "d6d4cf196bd0f4bcb690bcc264069780b52463ffaa1cce1281e65316465b8706"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/automatic_lyric_form.md",
+      "source_sha256": "6ab585183c280da8be06a7f8928564d5f72a34bd37bd32a6f22864692efafc5f"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/review_methods_v5.md",
+      "source_sha256": "8b5aa8492dd6dcec7913aedcaed410a28ae47d33a0893e2b5aa08c0b6a5141a7"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/understanding_v4.md",
+      "source_sha256": "068c618967752b676528a38207f5debba23bed1709a2fa32aba1a4a3ca83f74e"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_guided_input.md",
+      "source_sha256": "9027fda0ef2081ee6a6ab08b8b0ded6add37f81e176d9ae75cb87991701dffae"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/automatic_lyric_repair.md",
+      "source_sha256": "8cd54e0f7ce1152a6c0efbde2798019d374a2a22b2f1a843ffc8eccc0ae97d2f"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/mureka_prompt.md",
+      "source_sha256": "a3d5dd7382b6f61232a16aabc1b2f4a808d7b38efb80a760e93ae8b763677ff2"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/user_input.md",
+      "source_sha256": "1ba0abbeed855f3123feacd1487cff26cc67a370ec79c5971e72fb2b70395346"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/review_quality_v5.md",
+      "source_sha256": "e8cc2da5cc8cf2cd3ab48ae151e41121893609175750659c013841a0c36cbf80"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/music_repair.md",
+      "source_sha256": "9a40fb82eafdadfcbaa343b936f255246f36efa5a668a7de06a278fbdabf5862"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_summary.md",
+      "source_sha256": "c6940020e20f256e708e22cd65a4c7607057c3c78d4a93cccc343c6e338fa9a6"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/clarification.md",
+      "source_sha256": "a77028d6bbd42b300bf3e960eec0f6d0c9d219e611e086074601c37e4eed8624"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/lyric_reference.md",
+      "source_sha256": "5ba85bd5a85312473dd85b285f63038d511a62d02115f335c704780719a1d4f8"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/interview_boundary_scope.md",
+      "source_sha256": "1bcaee4e59d72517a44b8e53742159cafa0c59b97a76ee14495aa2df36df645a"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/review_evidence.md",
+      "source_sha256": "fe389b07db60865fee1ff008d2034ff2c56e4ddde318cbd4cda7ce990e4153cd"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/skill_methods.md",
+      "source_sha256": "7dc6897696e6427e244d4f868b25daa2e3e32deac390a9826b29d45d0a964813"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/recipient_imagery.md",
+      "source_sha256": "1462bd5a90ebb42ad5446ad2f9072c819e7a97ed5d497944242da32359987eca"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/mandarin_end_rhyme.md",
+      "source_sha256": "b6c6713ab3bcf4ffaa9c9cf58941acd8b5a726b93393b34e35ee5005b8feb333"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/planning_generation.md",
+      "source_sha256": "5abc07d189eda79d06219f1b2f6590e122fdc4ecc1c4386d819b32e231c227d2"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/understanding_v3.md",
+      "source_sha256": "a72696250dc9daa368c4ba4957df1f1d084a0b9dd8f7fab61d3b29691c7ead4c"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/lyric_craft.md",
+      "source_sha256": "3bdf34cbbad77559f164e4db3c7f86f9c048e9309a965ca95fae436222635439"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/review_craft.md",
+      "source_sha256": "796064b3e7e602b618b287014a8135f3d0406bcc902f312a05240198cfdb80b9"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/understanding.md",
+      "source_sha256": "01f4f51432f2c00d173782e6f2d09a4919d8324bff72eae00fdcafa9219e1623"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/review_facts.md",
+      "source_sha256": "a5429e9a15018ca7949e1a9312bd74c0771d7ae0989964e5249a91919d0a79db"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/review_sources_v4.md",
+      "source_sha256": "fc603f65678ee3ddcb4aa09b9057a5886cdc881d762b28823c25e22fb5de879b"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/review.md",
+      "source_sha256": "e4fec39731794b61644ba002fcc64bfd269136324930f27fb6bea2fb810f8e3e"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/songwriter_adapter.md",
+      "source_sha256": "1be92a5fdeeca2e862b43b6355386d04e6a57a09efa0ffdd2339c8a5ffbdab20"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/legacy/review_quality_v4.md",
+      "source_sha256": "26adea1cc7a251cf8ab300693f84e58f753df80822d4fbf9af7f87f21eb26920"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/composition/LICENSE",
+      "source_sha256": "dcf1862caccc15b318642682e347ae9794ca5d3376ece18a0e94773968959276"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/composition/NOTICE",
+      "source_sha256": "3b53a053ba6ba82e6acf9f52ec7bbdf34fea01a91fef1712c88e75b52d833ed6"
+    },
+    {
+      "path": "src/story_to_song/engine/agents/prompts/composition/manifest.json",
+      "source_sha256": "dcbc74dab5aa3b4f6070257fefcb2e464e59b6538382772452873e002280232d"
+    },
+    {
+      "path": "src/story_to_song/engine/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/story_to_song/engine/json_text.py",
+      "source_sha256": "de3ae5bfae04805d12d6deffb071836a28af845cca4f0f55a283878a3f444baf"
+    },
+    {
+      "path": "src/story_to_song/engine/model_retry.py",
+      "source_sha256": "d05f0e00c44f28a4d24b3031531d16476804f37eb391612dccf5250cfcd72dc3"
+    },
+    {
+      "path": "src/story_to_song/engine/model_runtime.py",
+      "source_sha256": "af484decae2aa90444a0808d1e8bc5aa9f3dbcc27fd9f1cc06e20f8e10d4e8e4"
+    },
+    {
+      "path": "src/story_to_song/engine/creations/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/story_to_song/engine/creations/direction.py",
+      "source_sha256": "ecb5ed19f5707f7fae303467f5d8bc728d30d3d72e96a0810c47fa567ae63662"
+    },
+    {
+      "path": "src/story_to_song/engine/creations/languages.py",
+      "source_sha256": "6821d333c8915ae304b203aa9a4ec1b0ae93fa80bc094c835050a2aba26cda30"
+    },
+    {
+      "path": "src/story_to_song/engine/generations/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/story_to_song/engine/generations/providers/__init__.py",
+      "source_sha256": "e1ea70307446e9d3d9e4421bfcb40d028c6645624fc0920719d255b89a611ca4"
+    },
+    {
+      "path": "src/story_to_song/engine/generations/providers/mureka.py",
+      "source_sha256": "1197d7c9dd6e37d78f85b4c3813e6fa286ff0d94f87a5eb2e4e31833c0c33c09"
+    },
+    {
+      "path": "src/story_to_song/engine/creations/interview_starter.py",
+      "source_sha256": "594fab93dc1a7759fd594479d674989b7849f9ed5a5c81fe699bd71521bd10fc"
+    }
+  ],
+  "adaptations": [
+    "Rename internal apps namespace to story_to_song.engine.",
+    "Replace Django model dispatch with credential-isolated standalone Gateway.",
+    "Allow explicit provider injection into execute_stage for private checkpointing.",
+    "Rename framework agent identifiers to story_to_song.",
+    "Load model_runtime as an installed module.",
+    "Reuse existing composition licenses and attribution.",
+    "Match production immediate interview starter and stage-specific streaming.",
+    "Match production summary and output recovery branches, review configuration and arrangement variation.",
+    "Preserve revision supplements, lyric outline and core-sentence binding.",
+    "Retain music task during transient query failures; CLI wait retries read-only polling."
+  ],
+  "verified_against": {
+    "image": "wo-zai-shuo:20261120-ui-refinement-v1",
+    "date": "2026-12-01"
+  }
+}

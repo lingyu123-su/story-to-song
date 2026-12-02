@@ -1,0 +1,51 @@
+[
+  {
+    "repository": "https://github.com/jtydhr88/music-composition-skills",
+    "commit": "7adca0c321db602deb3c94d79b04037cf339e5d2",
+    "skills": [
+      "mc-form",
+      "mc-arrangement-arch",
+      "mc-vocal-direction",
+      "mc-orchestration",
+      "mc-texture-layering",
+      "mc-rhythm-section"
+    ],
+    "files_sha256": {
+      "LICENSE": "dcf1862caccc15b318642682e347ae9794ca5d3376ece18a0e94773968959276",
+      "NOTICE": "fa1dc369b3de1f19c62011a9459f5b8500e2d0c7a3d46ad7479a05e99f99da3a",
+      "plugins/music-composition/skills/mc-form/reference.md": "059ebff17cda76ba09c120f289aec9d3f42b984a7153bd42a526afb65a29e334",
+      "plugins/music-composition/skills/mc-form/SKILL.md": "a5665de68e5298e3b878b8466eaaa95ee865031bdbc97e53383c2709e7c7415c",
+      "plugins/music-composition/skills/mc-vocal-direction/reference.md": "91652cc79d8c89d4a332c2424f95e023ad8a8c29f6a80b0b82554abfccb01f4f",
+      "plugins/music-composition/skills/mc-vocal-direction/SKILL.md": "04a1b89f6f1e00aa04c4dcf6e473617509998620a60db5e188eab7565eddc33e",
+      "plugins/music-composition/skills/mc-arrangement-arch/reference.md": "62556b2f2236d0c6aa420e927fd19c51f5e63c5b23585d3d17900f4913820129",
+      "plugins/music-composition/skills/mc-arrangement-arch/SKILL.md": "b42c952293ffd5262885259fe40e65eab0ddf76be57857c3978edfa817c92456",
+      "plugins/music-composition/skills/mc-orchestration/SKILL.md": "63f5c274ca229b30cff3d6bff29191fd56a01b281bbf92b14b928bfa842c578f",
+      "plugins/music-composition/skills/mc-texture-layering/SKILL.md": "089943088fce18817037aba7d7411f6775943770aeb67f93eb7f3022efc1d254",
+      "plugins/music-composition/skills/mc-rhythm-section/SKILL.md": "f885118be824360103a0c41fa095575d93c9953ee934c710467c24c6773201a8"
+    }
+  },
+  {
+    "repository": "https://github.com/jtydhr88/lyric-writing-skills",
+    "commit": "61c907495197f8fd041dbfc0849baa67da1368bc",
+    "skills": [
+      "lw-song-intent",
+      "lw-structure",
+      "lw-rhyme",
+      "lw-mandarin",
+      "lw-ai-tell-audit"
+    ],
+    "files_sha256": {
+      "LICENSE": "dcf1862caccc15b318642682e347ae9794ca5d3376ece18a0e94773968959276",
+      "NOTICE": "b5acd9aa90db49e9bad687b56cddecdefe7651157b1b8b182db08f11fc8b49a7",
+      "plugins/lyric-writing/skills/lw-ai-tell-audit/SKILL.md": "e8c029ee1d47545f7a3860102ad9dff44bebc6aabbd6237fa0505f7b84aabeff",
+      "plugins/lyric-writing/skills/lw-mandarin/reference.md": "31e439a85a4bc57c42d0da493e35a20355b998a1d8f02eff200787a5223b6ecd",
+      "plugins/lyric-writing/skills/lw-mandarin/SKILL.md": "bd553bffcc8934eb24ab045e8575b5e308083ff09b1ed8ade8b9ed744a02692d",
+      "plugins/lyric-writing/skills/lw-structure/reference.md": "f9ef8d1e390a7c69bc68ec6f6f1a04cf4728e98881629009112d4bb1f81199c4",
+      "plugins/lyric-writing/skills/lw-structure/reference-stability.md": "aa496b83032a7c7022699b3a965b371af3261103145dc2f4951e86b9ea0d5b62",
+      "plugins/lyric-writing/skills/lw-structure/SKILL.md": "4f039e0d33975e0a659f0a7b8a1a0a05cd0f62e7d46e9865582899dcb0c8324e",
+      "plugins/lyric-writing/skills/lw-song-intent/SKILL.md": "2cdd8184691936f8706b183e32429aef399e79bef14b8f9d4aaf69361b6552aa",
+      "plugins/lyric-writing/skills/lw-rhyme/reference.md": "c5b0ce7e29d22f26d06a47639f0a10c8ea4798777103110d4928a0d39a45bb4f",
+      "plugins/lyric-writing/skills/lw-rhyme/SKILL.md": "037ce5869bf1bccfc2a53135d26755ff41f2012b82d7b2e1725155fc412136d4"
+    }
+  }
+]

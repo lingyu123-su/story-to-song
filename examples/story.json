@@ -1,0 +1,18 @@
+{
+  "recipient": "someone",
+  "recipient_name": "阿岚",
+  "relationship": "friend",
+  "occasion": "birthday",
+  "expression_tone": "light",
+  "love_moment": "这是合成示例。去年十月一个雨夜，我和阿岚在城南车站等末班车。她掰给我半个烤红薯，我们蹲在长椅旁边吃，她笑着说，来都来了。我想用一首生日歌记住这种一起狼狈也能笑出来的亲近，希望她听了开心。",
+  "lyric_message": "和你一起，等车也算兜风。",
+  "interface_language": "zh",
+  "music_mode": "lyrics",
+  "lyric_language": "zh",
+  "vocal_type": "female",
+  "music_style": "folk",
+  "instruments": "guitar",
+  "tempo": "auto",
+  "mood": "auto",
+  "intent": "thanks"
+}

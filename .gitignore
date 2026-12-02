@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+runs/
+dist/
+build/
+*.egg-info/
+
+# Private runs, experimental evaluation and generated media
+.local/
+results/
+benchmarks/
+evaluations/
+*.log
+*.mp3
+*.wav
+*.flac
+*.mp4
+.DS_Store
