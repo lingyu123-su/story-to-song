@@ -1,0 +1,18 @@
+{
+  "recipient": "someone",
+  "recipient_name": "老友",
+  "relationship": "friend",
+  "occasion": "reunion",
+  "expression_tone": "direct",
+  "interface_language": "zh",
+  "music_mode": "lyrics",
+  "lyric_language": "zh",
+  "vocal_type": "auto",
+  "intent": "auto",
+  "mood": "auto",
+  "instruments": "auto",
+  "tempo": "auto",
+  "music_style": "jazz",
+  "lyric_message": "今晚先别说再见。",
+  "love_moment": "《赠卫八处士》中分别多年后重逢，烛光下感慨彼此变化。朋友的孩子已经长大，问我从哪里来，夜雨中剪春韭，端上黄粱。我珍惜战乱岁月里仍能坐下吃饭聊天的亲近。 请以诗中抒情主体为原型写一首现代歌曲，不写人物介绍。"
+}

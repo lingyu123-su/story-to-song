@@ -1,0 +1,18 @@
+{
+  "recipient": "self",
+  "recipient_name": "",
+  "relationship": null,
+  "occasion": null,
+  "expression_tone": null,
+  "interface_language": "zh",
+  "music_mode": "lyrics",
+  "lyric_language": "zh",
+  "vocal_type": "auto",
+  "intent": "auto",
+  "mood": "auto",
+  "instruments": "auto",
+  "tempo": "auto",
+  "music_style": "bossa",
+  "lyric_message": "",
+  "love_moment": "《饮酒》其五中住在人境而心远，采菊东篱下，悠然见南山，山气日夕佳、飞鸟相还。我想记住一个不急着解释的傍晚，轻松自处，别写成教别人放下。 请以诗中抒情主体为原型写一首现代歌曲，不写人物介绍。"
+}

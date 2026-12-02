@@ -1,0 +1,18 @@
+{
+  "recipient": "someone",
+  "recipient_name": "母亲",
+  "relationship": "mother",
+  "occasion": "mothers_day",
+  "expression_tone": "direct",
+  "interface_language": "zh",
+  "music_mode": "lyrics",
+  "lyric_language": "zh",
+  "vocal_type": "auto",
+  "intent": "auto",
+  "mood": "auto",
+  "instruments": "auto",
+  "tempo": "auto",
+  "music_style": "folk",
+  "lyric_message": "每一针每一线，我都带在身边。",
+  "love_moment": "《游子吟》的游子回想临行时母亲密密缝衣，担心他迟迟不归。我现在想感谢她把牵挂缝进衣服，珍惜这份照顾。 请以诗中抒情主体为原型写一首现代歌曲，不写人物介绍。"
+}
