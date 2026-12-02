@@ -1,6 +1,20 @@
-# 流程示意图与生成提示词
+# 项目头图、流程示意图与生成提示词
 
-三张图片使用内置 imagegen 生成，用于说明项目流程，不是实际产品截图。
+一张卡通头图和三张流程示意图使用内置 imagegen 生成，用于介绍项目，不是实际产品截图。
+
+## cartoon-hero
+
+图片：[cartoon-hero.png](cartoon-hero.png)
+
+```text
+Use case: illustration-story.
+Asset type: one large landscape hero illustration for the GitHub homepage / README of an open-source project named Story to Song.
+Primary request: A single cohesive, beautiful cartoon panorama about turning someone's personal story into a song. This is a warm human creative journey, not an AI dashboard or a technical flowchart. Create a wide 16:9 editorial storybook illustration with generous breathing room, readable at full README width.
+Style: sophisticated hand-drawn cartoon, clean flowing charcoal outlines, softly rounded forms, muted pastel accents (warm ivory, dusty coral, lavender, sage, pale blue), very subtle paper texture, charming but restrained and professionally art-directed. Soft ambient light, dimensional layering without glossy 3D. An inviting, imaginative little world.
+Composition: one continuous connected scene, no panels, no grids, no boxed steps. Across the lower two thirds, a gently winding ribbon of paper evolves into a flowing musical staff, connecting the entire world. At left, a person sits with a notebook and a few loose story fragments; small floating memory vignettes suggest a mother and grown child, two old friends sharing tea, and someone enjoying a quiet sunset alone. These memories should feel personal and alive, not generic romance. In the center, two distinct, friendly little illustrated companions, one shaped from a speech bubble and one from a pencil, help the person bring the fragments into a beautifully organized open songbook: conversation and creative writing, acting as helpers rather than dominating the people. A small handwritten check mark on an approval card near the human creator subtly shows that the author chooses when the work is ready. On the right, the paper ribbon becomes lively but graceful music notes around a microphone, headphones and a small speaker; people comfortably listen to the resulting music, with calm affection and individuality, not exaggerated reactions. A simple play-symbol motif may appear as part of the speaker, not as a fake clickable UI.
+Typography: reserve the upper middle for elegant, bold, legible hand-lettered main title exactly "Story to Song", with the smaller Simplified Chinese subtitle exactly "把你的故事，唱成歌". Only these two text lines; no other words or labels. Title must be integrated into the illustration with generous margins and no overlap with characters.
+Constraints: Human stories and genuine affection are the focus. Include family, friendship and self-care rather than only lovers. No robots, sci-fi circuits, code snippets, app windows, pricing, scores, status badges, URLs, watermarks, fake screenshots, giant vinyl records, dense annotation, or random decorative text. No hard dividing lines between scenes. The entire picture should read as one large, playful, elegant illustration that makes a developer want to explore the project.
+```
 
 ## project-overview
 

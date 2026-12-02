@@ -6,6 +6,8 @@
 
 [🌐 在线体验 heartgift](https://infini-music.top/) · [💡 项目介绍](#the-idea) · [🎧 故事示例](#examples) · [🚀 快速开始](#quick-start)
 
+![Story to Song：把你的故事，唱成歌](docs/images/cartoon-hero.png)
+
 `Python SDK / CLI` · `Microsoft Agent Framework` · `Mureka` · `六种语言`
 
 从不知道怎么讲起，到听见自己的故事。 (｡•̀ᴗ-)✧
